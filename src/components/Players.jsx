@@ -36,7 +36,7 @@ const s = {
     marginBottom: 12,
   },
   formCard: {
-    background: 'rgba(255,255,255,0.04)',
+    background: 'rgba(13,15,13,0.75)',
     border: '1px solid rgba(255,255,255,0.08)',
     borderRadius: 14,
     padding: '20px 20px 18px',
@@ -67,7 +67,7 @@ const s = {
     transition: 'opacity 0.2s',
   },
   playerCard: {
-    background: 'rgba(255,255,255,0.03)',
+    background: 'rgba(13,15,13,0.7)',
     border: '1px solid rgba(255,255,255,0.07)',
     borderRadius: 12,
     padding: '14px 18px',
