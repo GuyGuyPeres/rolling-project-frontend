@@ -53,7 +53,7 @@ describe('Players component', () => {
     fireEvent.change(screen.getByPlaceholderText('Position'), { target: { value: 'Forward' } })
     fireEvent.change(screen.getByPlaceholderText('Rating'), { target: { value: '91' } })
 
-    fireEvent.click(screen.getByText('Add Player'))
+    fireEvent.click(screen.getByText('+ Add'))
 
     await waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(3))
     const postCall = fetchMock.mock.calls[1]
@@ -71,7 +71,7 @@ describe('Players component', () => {
 
     await waitFor(() => expect(screen.getByText(/Lionel Messi/)).toBeInTheDocument())
 
-    fireEvent.click(screen.getByText('Delete'))
+    fireEvent.click(screen.getByText('Remove'))
 
     await waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(3))
     const deleteCall = fetchMock.mock.calls[1]
